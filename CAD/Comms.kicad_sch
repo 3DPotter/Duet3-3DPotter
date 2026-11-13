@@ -16337,7 +16337,7 @@
 				)
 			)
 		)
-		(property "Value" "59R"
+		(property "Value" "60R4"
 			(at 88.9 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16380,7 +16380,7 @@
 				)
 			)
 		)
-		(property "Part Number" " AC0402FR-0759RL"
+		(property "Part Number" " AC0402FR-0760R4L"
 			(at 86.36 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -16391,7 +16391,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C227152"
+		(property "LCSC" "C144744"
 			(at 86.36 41.91 90)
 			(hide yes)
 			(show_name no)
@@ -16438,7 +16438,7 @@
 				)
 			)
 		)
-		(property "Value" "59R"
+		(property "Value" "60R4"
 			(at 88.9 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16481,7 +16481,7 @@
 				)
 			)
 		)
-		(property "Part Number" " AC0402FR-0759RL"
+		(property "Part Number" " AC0402FR-0760R4L"
 			(at 86.36 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -16492,7 +16492,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C227152"
+		(property "LCSC" "C144744"
 			(at 86.36 54.61 90)
 			(hide yes)
 			(show_name no)
