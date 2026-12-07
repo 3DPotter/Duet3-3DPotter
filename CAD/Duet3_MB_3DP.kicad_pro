@@ -289,7 +289,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.57"
+      "sch_revision": "2.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -541,8 +541,7 @@
       "3DPotter"
     ],
     "pinned_symbol_libs": [
-      "3DPotter",
-      "2025-10-29_20-13-34"
+      "3DPotter"
     ]
   },
   "meta": {
@@ -974,7 +973,7 @@
         "uuid": "94813053-1316-4754-9fb4-4dbbf7dc780d"
       }
     ],
-    "used_designators": "R85-87,#PWR46,C41",
+    "used_designators": "R85-87,R173,R182,#PWR37,#PWR40,#PWR46,C41,C67,C170,M4,U11,U29",
     "variants": []
   },
   "sheets": [
@@ -1013,6 +1012,10 @@
     [
       "7b593209-5ca6-49ea-8b5e-34cdcea03084",
       "PDN Directives"
+    ],
+    [
+      "c322fce7-2d3c-42de-878d-c80ea32e1cd5",
+      "Memory"
     ]
   ],
   "text_variables": {},

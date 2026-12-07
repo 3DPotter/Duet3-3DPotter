@@ -6,8 +6,8 @@
 	(paper "A3" portrait)
 	(title_block
 		(title "Duet 3 MB 3DP")
-		(date "2026-07-23")
-		(rev "1.57")
+		(date "2026-12-07")
+		(rev "2.0")
 		(company "3DPotter")
 		(comment 1 "(c) 3DPotter")
 	)
@@ -121,6 +121,17 @@
 			(justify left bottom)
 		)
 		(uuid "d3d6f656-5f2d-489d-b978-0914e635c1c3")
+	)
+	(text "Flash Storage\n"
+		(exclude_from_sim no)
+		(at 125.73 170.18 0)
+		(effects
+			(font
+				(size 3.9878 3.9878)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0a67417-fd89-4a2e-9317-b55bc35998af")
 	)
 	(text "Quality (Higher)--->\nRC<AC<AF\nGRM<GRT<GCM"
 		(exclude_from_sim no)
@@ -494,6 +505,52 @@
 			(project "Duet3_MB_3DP"
 				(path "/94813053-1316-4754-9fb4-4dbbf7dc780d"
 					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 144.78)
+		(size 85.09 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c322fce7-2d3c-42de-878d-c80ea32e1cd5")
+		(property "Sheetname" "Memory"
+			(at 105.41 143.9414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "lobotomy.kicad_sch"
+			(at 105.41 192.4562 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Duet3_MB_3DP"
+				(path "/94813053-1316-4754-9fb4-4dbbf7dc780d"
+					(page "9")
 				)
 			)
 		)

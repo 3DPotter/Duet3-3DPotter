@@ -6,8 +6,8 @@
 	(paper "A3" portrait)
 	(title_block
 		(title "Duet 3 MB 3DP")
-		(date "2026-07-23")
-		(rev "1.57")
+		(date "2026-12-07")
+		(rev "2.0")
 		(company "3DPotter")
 	)
 	(lib_symbols)
@@ -53,7 +53,7 @@
 	)
 	(text "Path A.5v"
 		(exclude_from_sim no)
-		(at 24.13 100.33 0)
+		(at 22.86 133.35 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -73,7 +73,7 @@
 	)
 	(text "!padne CURRENT i=150mA t=U11.5,U11.30,U11.43,U11.72,U11.80,U11.96,U11.134 f=U11.44,U11.61,U11.95,U11.115,U11.135,U11.138"
 		(exclude_from_sim no)
-		(at 147.32 85.09 0)
+		(at 147.32 83.82 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -90,6 +90,26 @@
 			)
 		)
 		(uuid "53ea2bb6-45d2-4e27-a5c9-9331ff5d0b76")
+	)
+	(text "!padne CURRENT i=60mA t=U16.2,U16.14 f=U16.22,U16.25"
+		(exclude_from_sim no)
+		(at 74.93 93.98 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "5891192b-33b1-4d35-a2e4-5ebf50bf4d28")
+	)
+	(text "!padne RESISTANCE r=0.150 a=L10.1 b=L10.2"
+		(exclude_from_sim no)
+		(at 62.23 88.9 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "678cfb56-43a2-4d7e-9caa-d57af1421886")
 	)
 	(text "!padne CURRENT i=0.2A t=J19.5 f=J19.3"
 		(exclude_from_sim no)
@@ -123,7 +143,7 @@
 	)
 	(text "!padne REGULATOR v=3.3V gain=1 p=U4.3 n=C43.2 f=C204.2 t=U4.1"
 		(exclude_from_sim no)
-		(at 85.09 80.01 0)
+		(at 85.09 78.74 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -213,7 +233,7 @@
 	)
 	(text "!padne CURRENT i=0.08A t=U26.1 f=U26.11,U26.12"
 		(exclude_from_sim no)
-		(at 68.58 109.22 0)
+		(at 67.31 142.24 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -253,7 +273,7 @@
 	)
 	(text "!padne CURRENT i=0.07A t=U13.3 f=U13.2"
 		(exclude_from_sim no)
-		(at 59.69 119.38 0)
+		(at 58.42 152.4 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -263,7 +283,7 @@
 	)
 	(text "!padne CURRENT i=0.08A t=U14.1 f=U14.11,U14.12"
 		(exclude_from_sim no)
-		(at 68.58 104.14 0)
+		(at 67.31 137.16 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -283,7 +303,7 @@
 	)
 	(text "!padne CURRENT i=0.08A t=U25.1 f=U25.11,U25.12"
 		(exclude_from_sim no)
-		(at 68.58 114.3 0)
+		(at 67.31 147.32 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -293,7 +313,7 @@
 	)
 	(text "!padne RESISTANCE r=0.4 a=D25.1 b=D25.2"
 		(exclude_from_sim no)
-		(at 59.69 74.93 0)
+		(at 59.69 73.66 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -323,7 +343,7 @@
 	)
 	(text "Path A (5VINT -> 3.3V)"
 		(exclude_from_sim no)
-		(at 31.75 71.12 0)
+		(at 31.75 69.85 0)
 		(effects
 			(font
 				(size 1.524 1.524)
