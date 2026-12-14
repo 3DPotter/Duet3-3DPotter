@@ -10759,7 +10759,7 @@
 				)
 				(uuid "dff7cc12-dfe0-4b79-a07e-2cac68ef963f")
 			)
-			(table_cell "2.0(?)"
+			(table_cell "2.0"
 				(exclude_from_sim no)
 				(at 200.66 349.25 0)
 				(size 26.67 3.81)
